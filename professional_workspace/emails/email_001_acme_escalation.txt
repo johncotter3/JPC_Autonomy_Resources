@@ -1,0 +1,11 @@
+From: Dana Brooks <dana@acmelogistics.example>
+To: account-team@example.com
+Subject: Need executive-ready update on dashboard delays
+
+Hi team,
+
+We need a written explanation and mitigation plan for the dashboard delays by tomorrow afternoon.
+Our COO is asking whether this will affect our Q3 renewal. Please include who owns the fix and when
+we can validate it.
+
+Dana

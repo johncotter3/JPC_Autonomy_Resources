@@ -1,0 +1,10 @@
+Weekly Business Review Template
+
+Sections:
+1. Executive summary
+2. Wins
+3. Metrics that changed
+4. Risks and blockers
+5. Customer issues
+6. Decisions needed
+7. Actions and owners

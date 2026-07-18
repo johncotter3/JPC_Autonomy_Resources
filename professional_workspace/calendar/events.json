@@ -1,0 +1,38 @@
+[
+  {
+    "date": "2026-05-14",
+    "start": "09:00",
+    "end": "09:30",
+    "title": "Team standup"
+  },
+  {
+    "date": "2026-05-14",
+    "start": "10:00",
+    "end": "11:00",
+    "title": "Acme escalation prep"
+  },
+  {
+    "date": "2026-05-14",
+    "start": "13:00",
+    "end": "14:30",
+    "title": "Product launch work session"
+  },
+  {
+    "date": "2026-05-14",
+    "start": "15:00",
+    "end": "15:45",
+    "title": "Finance budget review"
+  },
+  {
+    "date": "2026-05-15",
+    "start": "11:00",
+    "end": "11:30",
+    "title": "Recruiting intake"
+  },
+  {
+    "date": "2026-05-15",
+    "start": "14:00",
+    "end": "15:00",
+    "title": "Go-to-market sync"
+  }
+]

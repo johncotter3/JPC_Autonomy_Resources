@@ -1,0 +1,16 @@
+Customer Escalation Call - Acme Logistics - May 12, 2026
+
+Customer: Acme Logistics
+Contacts: Dana Brooks, VP Operations; Eli Shah, Analytics Manager
+
+Summary:
+- Acme is frustrated by delayed dashboard refreshes during peak shipping hours.
+- They want an explanation they can share with their COO by Friday.
+- Dana asked for a named owner and a mitigation plan.
+- Eli said the team can test a beta fix if it is available next week.
+- We promised a written update within 24 hours.
+
+Internal notes:
+- Root cause appears related to query queue saturation.
+- Engineering has a hotfix branch under review.
+- Customer has renewal in 45 days.

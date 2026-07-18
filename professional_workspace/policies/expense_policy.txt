@@ -1,0 +1,7 @@
+Expense Policy
+
+- Meals over $75 require a business justification.
+- Software subscriptions over $500 require manager approval.
+- Travel must include destination, business purpose, and dates.
+- Receipts are required for expenses over $25.
+- Client gifts over $100 require compliance review.

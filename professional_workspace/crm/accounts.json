@@ -1,0 +1,29 @@
+{
+  "Acme Logistics": {
+    "industry": "Logistics",
+    "arr": 240000,
+    "renewal_days": 45,
+    "health": "At risk",
+    "executive_sponsor": "Dana Brooks, VP Operations",
+    "open_issue": "Dashboard refresh delays during peak shipping hours",
+    "next_best_action": "Send mitigation plan and assign named owner within 24 hours"
+  },
+  "Northwind Health": {
+    "industry": "Healthcare",
+    "arr": 180000,
+    "renewal_days": 120,
+    "health": "Green",
+    "executive_sponsor": "Rina Kapoor, Director of Analytics",
+    "open_issue": "Waiting for onboarding training dates",
+    "next_best_action": "Offer two training windows and share onboarding checklist"
+  },
+  "Globex Retail": {
+    "industry": "Retail",
+    "arr": 95000,
+    "renewal_days": 30,
+    "health": "Yellow",
+    "executive_sponsor": "Luis Ortega, VP Digital",
+    "open_issue": "Needs pricing example for enterprise tier",
+    "next_best_action": "Send pricing walkthrough and ROI example"
+  }
+}

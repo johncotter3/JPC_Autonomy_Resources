@@ -1,0 +1,16 @@
+Q3 Launch Plan
+
+Goal: Launch the new analytics dashboard to all paid customers.
+
+Workstreams:
+1. Product readiness - analytics export, dashboard refresh reliability, onboarding copy.
+2. Sales readiness - pricing examples, objection handling, renewal talking points.
+3. Support readiness - customer FAQ, troubleshooting guide, escalation playbook.
+4. Legal and compliance - data handling review, terms update, vendor questionnaire.
+
+Key dates:
+- May 21: legal review complete
+- May 24: customer FAQ complete
+- May 30: go/no-go checkpoint
+- June 7: support training
+- June 17: public launch

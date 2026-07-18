@@ -1,0 +1,6 @@
+From: Recruiting <recruiting@example.com>
+To: you@example.com
+Subject: Interview panel prep for Senior Data Analyst candidate
+
+The Senior Data Analyst candidate will meet the panel next Tuesday. Please prepare 4 job-relevant
+questions and a scorecard focused on SQL, stakeholder communication, and business judgment.

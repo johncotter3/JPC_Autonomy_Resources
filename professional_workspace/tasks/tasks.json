@@ -1,0 +1,65 @@
+[
+  {
+    "id": "T-101",
+    "project": "Launch",
+    "owner": "Maya",
+    "title": "Draft executive launch summary",
+    "due": "2026-05-16",
+    "status": "open",
+    "priority": "high"
+  },
+  {
+    "id": "T-102",
+    "project": "Launch",
+    "owner": "Sam",
+    "title": "Rewrite onboarding copy",
+    "due": "2026-05-20",
+    "status": "open",
+    "priority": "medium"
+  },
+  {
+    "id": "T-103",
+    "project": "Launch",
+    "owner": "Alex",
+    "title": "Prepare customer FAQ",
+    "due": "2026-05-24",
+    "status": "open",
+    "priority": "medium"
+  },
+  {
+    "id": "T-104",
+    "project": "Launch",
+    "owner": "Jordan",
+    "title": "Confirm analytics export delivery date",
+    "due": "2026-05-18",
+    "status": "open",
+    "priority": "high"
+  },
+  {
+    "id": "T-201",
+    "project": "Acme",
+    "owner": "You",
+    "title": "Send Acme mitigation plan",
+    "due": "2026-05-15",
+    "status": "open",
+    "priority": "urgent"
+  },
+  {
+    "id": "T-202",
+    "project": "Acme",
+    "owner": "Engineering",
+    "title": "Review hotfix branch",
+    "due": "2026-05-17",
+    "status": "open",
+    "priority": "high"
+  },
+  {
+    "id": "T-301",
+    "project": "Hiring",
+    "owner": "You",
+    "title": "Prepare analyst interview questions",
+    "due": "2026-05-19",
+    "status": "open",
+    "priority": "medium"
+  }
+]

@@ -1,0 +1,6 @@
+From: Finance Ops <finance@example.com>
+To: you@example.com
+Subject: Q3 vendor budget inputs due Friday
+
+Please send your Q3 vendor budget inputs by Friday at 5pm. Include expected spend, business owner,
+renewal date, and whether the vendor is critical for launch.

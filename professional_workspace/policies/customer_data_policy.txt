@@ -1,0 +1,7 @@
+Customer Data Policy
+
+- Do not include customer personal data in public documents.
+- Customer names may be used in internal documents when there is a business need.
+- External customer communications must avoid internal-only root cause details unless approved by Legal.
+- Security incidents must be escalated to Security within 2 hours.
+- For executive-facing customer updates, include impact, mitigation, owner, timeline, and next checkpoint.

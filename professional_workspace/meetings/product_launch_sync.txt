@@ -1,0 +1,15 @@
+Product Launch Sync - May 13, 2026
+
+Attendees: Maya Patel, Jordan Lee, Sam Rivera, Priya Chen, Alex Morgan
+
+Notes:
+- Launch target is June 17, 2026.
+- Legal review is not complete. Priya owns the final pass and expects to finish by May 21.
+- Beta customers liked the dashboard but asked for simpler onboarding copy.
+- Support team needs a one-page troubleshooting guide before training begins.
+- Jordan is worried that the analytics export feature may slip by one week.
+- Decision: keep June 17 as the public date, but hold a go/no-go checkpoint on May 30.
+- Action: Maya to draft executive launch summary by May 16.
+- Action: Sam to rewrite onboarding copy by May 20.
+- Action: Alex to prepare customer FAQ by May 24.
+- Risk: sales enablement deck is still missing pricing examples.
