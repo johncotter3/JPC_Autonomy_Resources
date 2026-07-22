@@ -11,6 +11,7 @@ These are the source notebooks published through the [JPC Autonomy and AI Adviso
 | [Embeddings From Basics to Real Applications](embeddings_basics_to_real_applications.ipynb) | Vectors, cosine similarity, semantic search, routing, recommendations, duplicate detection, clustering, retrieval, and evaluation | Starting with embeddings before adopting a model API | Python standard library only |
 | [Nemotron3 + Ollama for Working Professionals](nemotron3-ollama-professional-agents.ipynb) | Reusable skills, safe workspace tools, structured output, tool-calling agents, SQLite memory, specialist agents, multi-agent workflows, sub-agents, and MCP | Building local assistants around real professional workflows | Python, Ollama, Nemotron 3, and notebook-installed packages |
 | [Reliable Agentic Browser Framework](nemotron3_browser_use_reliable_agentic_framework.ipynb) | Task contracts, domain and action gates, evidence logs, approval controls, retries, browser-use tools, specialist agents, and MCP integration | Building browser agents that need more control than a one-shot prompt | Python 3.11+, Ollama, Nemotron 3, browser-use, and Chromium |
+| [Cosmos 3 Edge Local Physical AI Lab](cosmos3-edge-local-physical-ai-lab.ipynb) | Grounded robot planning, counterfactual world branches, temporal action maps, predict-critic-revise physics checks, and optional world generation | Exploring physical AI with a local single-GPU world model | WSL2/Linux, Python 3.13, NVIDIA GPU, Transformers 5.11+, and Cosmos3-Edge |
 
 If you are new to the collection, start with the embeddings notebook. Move to the professional-agents notebook for local tool use and memory, then use the browser framework when the workflow needs web interaction.
 
@@ -68,6 +69,18 @@ browser-use install
 
 Browser automation can click, type, download, and submit forms. Keep the notebook's dry-run mode, domain allowlist, action gates, and approval checks enabled until you have reviewed the target workflow.
 
+## Running the Cosmos 3 notebook
+
+The Cosmos 3 lab uses NVIDIA's open `nvidia/Cosmos3-Edge` checkpoint. Edge is the compact 4B member of the family and the recommended starting point for single-GPU inference. Unlike the Ollama notebooks, its supported local stack is Linux; Windows users should open the repository from Ubuntu under WSL2.
+
+The notebook contains the complete environment commands. In brief, create its Python 3.13 environment, install the CUDA-backed PyTorch and Transformers dependencies, accept the model terms on Hugging Face, run `hf auth login`, and select the **Cosmos 3 Edge (local GPU)** kernel. The model runs by default. To inspect or validate the notebook without loading the checkpoint, start Jupyter with:
+
+```bash
+COSMOS3_RUN_MODEL=0 jupyter lab
+```
+
+The first model run downloads the checkpoint plus several small teaching assets from NVIDIA's official Cosmos reasoner cookbook. Prompts, responses, asset hashes, overlays, timelines, and the final run check are saved under `cosmos3_lab_outputs/`. The optional image-to-video extension requires a separate [Cosmos Framework](https://github.com/NVIDIA/cosmos-framework) environment and stays disabled until `COSMOS3_RUN_GENERATOR=1` is set.
+
 ## Demo professional workspace
 
 `professional_workspace/` is a synthetic company workspace used by the professional-agents notebook. It contains fake calendar events, CRM accounts, emails, policies, meetings, sales data, tasks, and report outputs. It lets the examples exercise realistic tools without connecting to a real email account, calendar, CRM, or finance system.
@@ -95,6 +108,7 @@ Do not replace the synthetic workspace with company data until you have reviewed
 ```text
 .
 ├── embeddings_basics_to_real_applications.ipynb
+├── cosmos3-edge-local-physical-ai-lab.ipynb
 ├── nemotron3-ollama-professional-agents.ipynb
 ├── nemotron3_browser_use_reliable_agentic_framework.ipynb
 ├── professional_mcp_server.py
